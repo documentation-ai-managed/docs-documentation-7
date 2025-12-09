@@ -1,0 +1,103 @@
+---
+title: Welcome to 성태 강 Documentation
+description: An overview of the 성태 강 Documentation platform, its purpose, and key benefits for organizing project documentation.
+---
+
+## Overview
+
+Welcome to the 성태 강 Documentation platform. You use this space to organize, manage, and publish all your project documentation in one centralized location. It provides powerful tools for creating structured docs, collaborating with teams, and customizing the look to match your brand, including the signature color `#3B82F6`.
+
+<Columns cols={3}>
+  <Card title="Centralized Organization" icon="folder" href="/docs/organization">
+    Group related docs into spaces and projects for easy navigation.
+  </Card>
+  <Card title="Team Collaboration" icon="users" href="/docs/collaboration">
+    Share edits, review changes, and maintain version history seamlessly.
+  </Card>
+  <Card title="Custom Branding" icon="palette" href="/docs/customization">
+    Apply your brand color `#3B82F6` and logos across all pages.
+  </Card>
+</Columns>
+
+## Core Purpose and Benefits
+
+You build documentation that scales with your projects. The platform eliminates scattered notes and wikis by offering markdown-based editing, search, and analytics. Key benefits include:
+
+- **Version Control**: Track changes like Git without external tools.
+- **Search and Navigation**: Full-text search finds content instantly.
+- **Export Options**: Generate PDFs or static sites for offline use.
+
+<Callout kind="tip">
+  Start small—create your first space today to experience these benefits.
+</Callout>
+
+## Getting Started
+
+Follow these steps to set up your documentation space quickly.
+
+<Steps>
+  <Step title="Create Your Space" icon="plus">
+    Log in and click **New Space**. Enter a name like "My Project Docs".
+  </Step>
+  <Step title="Add Your First Page" icon="file-text">
+    Select **New Page** and choose the `introduction.mdx` template. Write in markdown or MDX.
+  </Step>
+  <Step title="Customize Branding" icon="settings">
+    Go to **Space Settings > Branding**. Set your primary color to `#3B82F6`.
+
+    <CodeGroup tabs="CSS,JSON">
+      ```css
+      :root {
+        --brand-color: #3B82F6;
+      }
+      .header {
+        background-color: var(--brand-color);
+      }
+      ```
+      ```json
+      {
+        "theme": {
+          "primaryColor": "#3B82F6"
+        }
+      }
+      ```
+    </CodeGroup>
+  </Step>
+  <Step title="Publish and Share" icon="globe">
+    Click **Publish** to make your docs live. Share the URL with your team.
+  </Step>
+</Steps>
+
+## Advanced Customization
+
+You extend the platform with custom components and integrations.
+
+<Tabs>
+  <Tab title="Embed Code Snippets" icon="code">
+    Use fenced code blocks for syntax highlighting across languages.
+
+    ```javascript
+    // Realistic example: API client setup
+    const client = new ApiClient({
+      baseURL: 'https://api.example.com',
+      headers: { Authorization: `Bearer ${token}` }
+    });
+    ```
+  </Tab>
+  <Tab title="Add Navigation" icon="menu">
+    Configure sidebar links in your space settings for better structure.
+  </Tab>
+</Tabs>
+
+<Expandable title="Frequently Asked Questions" default-open="false">
+  ### Can I import existing docs?
+  Yes, upload markdown files or connect to GitHub repositories.
+
+  ### What about SEO?
+  Published pages include meta tags optimized for search engines.
+
+  ### Is there a CLI tool?
+  Install via `npm install -g sngtae-docs-cli` for local editing.
+</Expandable>
+
+This platform empowers you to maintain professional documentation effortlessly. Explore the linked sections to dive deeper.

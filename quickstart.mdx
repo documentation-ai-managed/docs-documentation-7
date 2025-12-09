@@ -1,0 +1,120 @@
+---
+title: Quickstart Guide
+description: Step-by-step instructions to set up your first documentation space and create your initial project docs.
+---
+
+## Get Started in Minutes
+
+Set up your 성태 강 Documentation space quickly. Follow these steps to create an account, configure your space, add your first document, and navigate the interface. You will have a fully functional documentation site ready in under 5 minutes.
+
+<Callout kind="tip">
+  Use your brand color `#3B82F6` in themes for a customized look.
+</Callout>
+
+## Step-by-Step Setup
+
+Use these sequential steps to launch your documentation.
+
+<Steps>
+  <Step title="Create Account" icon="user-plus">
+    Visit the signup page and enter your email and password.
+
+    <Tabs>
+      <Tab title="Web Browser" icon="globe">
+        Open your browser and go to `https://docs.seongtae-gang.com/signup`.
+      </Tab>
+      <Tab title="Google OAuth" icon="google">
+        Click "Sign up with Google" for instant access.
+      </Tab>
+    </Tabs>
+  </Step>
+
+  <Step title="Set Up Space" icon="folder-plus">
+    After login, create a new documentation space.
+
+    1. Click **New Space** in the dashboard.
+    2. Enter space name like "My Project Docs".
+    3. Select template: "Empty" or "API Docs".
+    4. Apply brand color `#3B82F6` in settings.
+
+    <Image
+      src="https://via.placeholder.com/800x400/3B82F6/FFFFFF?text=Space+Setup"
+      alt="Screenshot of space creation interface"
+      width="800"
+      height="400"
+    />
+  </Step>
+
+  <Step title="Create First Document" icon="file-plus">
+    Add your initial page using MDX.
+
+    <CodeGroup tabs="MDX,Markdown">
+```mdx
+---
+title: Welcome
+description: Your first doc page.
+---
+
+## Hello World
+
+Start writing here.
+```
+```markdown
+# Welcome
+
+Your first Markdown page.
+
+## Hello World
+```
+    </CodeGroup>
+
+    Save as `quickstart.mdx` in your space root.
+  </Step>
+
+  <Step title="Navigate Basics" icon="compass">
+    Explore the editor and preview.
+
+    - **Sidebar**: Pages, settings, themes.
+    - **Editor**: Real-time MDX preview.
+    - **Publish**: Deploy to custom domain.
+
+    ```mermaid
+    graph TD
+        A[Login] --> B[Dashboard]
+        B --> C[New Space]
+        C --> D[Add Doc]
+        D --> E[Publish]
+    ```
+  </Step>
+</Steps>
+
+## Next Steps
+
+Discover more features after setup.
+
+<Columns cols={3}>
+  <Card title="Customize Theme" icon="palette" href="/docs/themes">
+    Apply `#3B82F6` and custom fonts.
+  </Card>
+  <Card title="Add Collaboration" icon="users" href="/docs/teams">
+    Invite team members instantly.
+  </Card>
+  <Card title="API Integration" icon="code" href="/docs/api">
+    Embed dynamic content.
+  </Card>
+</Columns>
+
+## Frequently Asked Questions
+
+<ExpandableGroup>
+  <Expandable title="What is MDX?" default-open="true">
+    MDX combines Markdown with JSX components for interactive docs. Use components like `<Steps>` for guides.
+  </Expandable>
+  <Expandable title="Troubleshoot Login Issues">
+    Clear browser cache or try incognito mode. Contact support if persists.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="success">
+  Congratulations! Your documentation space is live. Share the URL with your team.
+</Callout>

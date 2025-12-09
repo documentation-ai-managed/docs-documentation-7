@@ -1,0 +1,138 @@
+---
+title: Changelog
+description: Track updates, new features, and improvements in 성태 강 Documentation over time.
+---
+
+## Changelog Overview
+
+성태 강 Documentation evolves rapidly to help you organize and manage project docs efficiently. Review recent releases below to see new features, enhancements, bug fixes, and breaking changes. Each version includes detailed notes on what changed and how it affects you.
+
+Stay current by subscribing to updates or checking this page regularly.
+
+<Callout kind="info">
+  Breaking changes appear with `breaking` tags. Review migration steps before upgrading.
+</Callout>
+
+## Recent Releases
+
+<Update label="2024-10-20" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added real-time collaboration for teams, enabling live edits across users.
+- Introduced customizable themes with your brand color `#3B82F6`.
+- New search indexing for faster navigation in large doc spaces.
+
+## Improvements
+
+- Enhanced performance: Page loads now `<20%` faster on average.
+- Better mobile responsiveness for on-the-go editing.
+
+## Bug Fixes
+
+- Fixed sidebar collapse issue on narrow screens.
+- Resolved export failures for docs with embedded images.
+
+</Update>
+
+<Update label="2024-09-15" description="v1.1.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Integrated version history with diff viewer to track changes over time.
+- Added API endpoints for programmatic doc management.
+
+<CodeGroup tabs="JavaScript,Python">
+```javascript
+const response = await fetch('/api/docs/{spaceId}', {
+  headers: { 'Authorization': `Bearer {API_KEY}` }
+});
+const docs = await response.json();
+console.log(docs);
+```
+```python
+import requests
+response = requests.get(
+    f'/api/docs/{space_id}',
+    headers={'Authorization': f'Bearer {api_key}'}
+)
+docs = response.json()
+print(docs)
+```
+</CodeGroup>
+
+## Bug Fixes
+
+- Corrected markdown rendering for nested lists and tables.
+- Patched authentication token refresh loop.
+
+</Update>
+
+<Update label="2024-08-01" description="v1.0.0" tags={["feature", "breaking"]}>
+
+## Initial Release
+
+- Core documentation workspace with MDX support.
+- User authentication and space organization.
+- Basic editor with syntax highlighting.
+
+## Breaking Changes
+
+- Initial schema update requires re-importing existing docs.
+
+<Callout kind="tip" default-open="true">
+  Migrate using the built-in importer tool.
+</Callout>
+
+</Update>
+
+## Upcoming Features
+
+Explore what's coming next to enhance your documentation workflow.
+
+<Columns cols={3}>
+  <Card title="AI Assistant" icon="bot" href="/docs/ai-assistant">
+    Generate outlines and content automatically.
+  </Card>
+  <Card title="Advanced Analytics" icon="bar-chart-3" href="/docs/analytics">
+    Track doc views and engagement metrics.
+  </Card>
+  <Card title="Plugin System" icon="puzzle" href="/docs/plugins">
+    Extend functionality with custom plugins.
+  </Card>
+</Columns>
+
+## How to Stay Updated
+
+Follow these steps to keep your 성태 강 Documentation instance current.
+
+<Steps>
+  <Step title="Check Releases" icon="git-branch">
+    Visit this changelog page weekly for new versions.
+  </Step>
+  <Step title="Auto-Update" icon="refresh-cw">
+    Enable automatic updates in your space settings.
+  </Step>
+  <Step title="Subscribe" icon="bell">
+    Join the newsletter for email notifications on major releases.
+  </Step>
+</Steps>
+
+<Tabs>
+  <Tab title="GitHub" icon="github">
+    Watch the repository for commit notifications and releases.
+  </Tab>
+  <Tab title="Discord" icon="message-circle">
+    Join the community server for real-time discussions.
+  </Tab>
+</Tabs>
+
+<Expandable title="Detailed Migration Guide" default-open="false">
+
+For v1.2.0 upgrades:
+
+1. Backup your space.
+2. Run `npm update @sungtaekang/docs`.
+3. Test collaboration features.
+
+</Expandable>

@@ -1,0 +1,139 @@
+---
+title: Customization and Configuration
+description: Learn how to configure your documentation space, including branding, themes, and user permissions.
+---
+
+## Overview
+
+Customize your 성태 강 Documentation space to match your brand and workflow. Set your brand color, adjust themes for better readability, manage user permissions, and explore export options. These settings help you create a tailored experience for your team.
+
+<Columns cols={2}>
+  <Card title="Brand Color" icon="palette" href="#brand-color">
+    Apply your hex color like `#3B82F6` across the site.
+  </Card>
+  <Card title="Themes" icon="moon" href="#themes">
+    Switch between light and dark modes.
+  </Card>
+  <Card title="Access Controls" icon="shield" href="#access">
+    Define who can edit and view docs.
+  </Card>
+  <Card title="Exports" icon="download" href="#exports">
+    Generate PDFs or Markdown files.
+  </Card>
+</Columns>
+
+## Brand Color Setup
+
+Match your documentation to your brand using a simple hex code. For 성태 강 Documentation, use `#3B82F6` as the primary blue.
+
+<Steps>
+  <Step title="Access Settings" icon="settings">
+    Navigate to **Project Settings** > **Branding**.
+  </Step>
+  <Step title="Enter Hex Code" icon="hash">
+    Input your color, such as `#3B82F6`.
+  </Step>
+  <Step title="Preview and Save" icon="save">
+    Preview changes and click **Apply**.
+
+    <CodeGroup tabs="JSON,JS">
+```json
+{
+  "branding": {
+    "primaryColor": "#3B82F6",
+    "secondaryColor": "#1D4ED8"
+  }
+}
+```
+```javascript
+const config = {
+  branding: {
+    primaryColor: '#3B82F6',
+    secondaryColor: '#1D4ED8'
+  }
+};
+```
+    </CodeGroup>
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Test multiple colors in preview mode before saving to ensure accessibility compliance.
+</Callout>
+
+## Theme Customization
+
+Choose themes to improve user experience. 성태 강 Documentation supports light, dark, and auto modes.
+
+<Tabs>
+  <Tab title="Light Theme" icon="sun">
+    Ideal for daytime use with high contrast.
+
+    ```css
+    :root {
+      --bg-primary: #ffffff;
+      --text-primary: #111827;
+      --accent: #3B82F6;
+    }
+    ```
+  </Tab>
+  <Tab title="Dark Theme" icon="moon">
+    Reduces eye strain in low-light environments.
+
+    ```css
+    :root {
+      --bg-primary: #0f172a;
+      --text-primary: #f1f5f9;
+      --accent: #60a5fa;
+    }
+    ```
+  </Tab>
+  <Tab title="Auto" icon="monitor">
+    Switches based on system preferences.
+
+    Set `theme: 'auto'` in your config file.
+  </Tab>
+</Tabs>
+
+## User Access Controls
+
+Control who accesses your documentation. Assign roles like Viewer, Editor, or Admin.
+
+<ExpandableGroup>
+  <Expandable title="Role Permissions" default-open="true">
+    
+| Role   | View | Edit | Delete | Admin |
+|--------|------|------|--------|-------|
+| Viewer | ✅   | ❌   | ❌     | ❌    |
+| Editor | ✅   | ✅   | ❌     | ❌    |
+| Admin  | ✅   | ✅   | ✅     | ✅    |
+
+    Update via API:
+
+    ```javascript
+    await fetch('/api/users/123/roles', {
+      method: 'PATCH',
+      body: JSON.stringify({ role: 'editor' })
+    });
+    ```
+  </Expandable>
+  <Expandable title="Invite Users">
+    Send invites from **Team** > **Members** with custom permissions.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="alert">
+  Always review permissions before granting Admin access to prevent unintended changes.
+</Callout>
+
+## Export Options
+
+Export your documentation for offline use or sharing.
+
+| Format    | Use Case                  | Command Example                  |
+|-----------|---------------------------|----------------------------------|
+| Markdown  | Git repos, backups        | `npm run export:md`             |
+| PDF       | Reports, printing         | `npm run export:pdf`            |
+| HTML      | Static sites              | `npm run build:static`          |
+
+Run exports from your project root. For large sites, use `--parallel` flag to speed up processing.

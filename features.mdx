@@ -1,0 +1,112 @@
+---
+title: Core Features
+description: Explore the essential features of 성태 강 Documentation for managing and organizing your project documentation effectively.
+---
+
+## Overview
+
+성태 강 Documentation provides powerful tools to streamline your project documentation. You organize content hierarchically, collaborate with teams, search efficiently, and track changes with version control. These core features help you maintain clear, up-to-date docs.
+
+<Columns cols={2}>
+  <Card title="Document Organization" icon="folder" href="#">
+    Structure your docs with folders and pages for easy access.
+  </Card>
+  <Card title="Collaboration Tools" icon="users" href="#">
+    Share edits and feedback in real-time with your team.
+  </Card>
+  <Card title="Search and Navigation" icon="search" href="#">
+    Find content quickly with full-text search and smart menus.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="#">
+    Track changes and revert with integrated Git support.
+  </Card>
+</Columns>
+
+## Document Organization
+
+You create a logical structure for your documentation using nested pages and folders. Start by setting up a sidebar navigation that reflects your project's architecture.
+
+<Steps>
+  <Step title="Create Folders" icon="folder-plus">
+    Navigate to your workspace and select **New Folder**. Name it after your main section, such as `api-reference`.
+  </Step>
+  <Step title="Add Pages" icon="file-plus">
+    Inside the folder, create MDX pages. Use frontmatter for metadata:
+    
+````mdx
+```mdx
+---
+title: API Endpoints
+description: Core API documentation.
+---
+```
+````
+  </Step>
+  <Step title="Reorder Content" icon="move">
+    Drag pages in the sidebar to match your workflow. Publish changes to update the live site.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Use consistent naming like `quickstart.mdx` or `changelog.mdx` to improve discoverability.
+</Callout>
+
+## Collaboration Tools
+
+Invite team members to co-edit docs securely. Features include real-time previews and comment threads.
+
+<Tabs>
+  <Tab title="Invite Collaborators" icon="user-plus">
+    Go to **Settings > Team** and add emails. Assign roles: admin, editor, or viewer.
+  </Tab>
+  <Tab title="Real-time Edits" icon="edit-3">
+    Multiple users edit simultaneously. Changes appear live with user avatars.
+  </Tab>
+  <Tab title="Comments" icon="message-circle">
+    Highlight text and add feedback. Resolve threads once addressed.
+  </Tab>
+</Tabs>
+
+## Search and Navigation
+
+Full-text search indexes all your content. You navigate via breadcrumb trails and auto-generated menus.
+
+| Feature | Description | Benefit |
+|---------|-------------|---------|
+| Global Search | Query across all pages | Find `API_KEY` usage instantly |
+| Breadcrumbs | Path like Home > API > Endpoints | Quick backtracking |
+| Sidebar Filters | Tag-based organization | Filter by `internal` or `public` |
+
+<Expandable title="Advanced Search Tips" default-open="false">
+  Use quotes for phrases: `"error handling"`. Exclude terms with `-deprecated`.
+</Expandable>
+
+## Version Control Basics
+
+Integrate Git for change tracking. You commit docs like code, enabling rollbacks and branches.
+
+<CodeGroup tabs="Git CLI,Web UI">
+  ```bash
+  # Clone your docs repo
+  git clone https://github.com/your-org/sungtae-kang-docs.git
+  cd sungtae-kang-docs
+  
+  # Make changes and commit
+  git add features.mdx
+  git commit -m "Update core features section"
+  git push origin main
+  ```
+  ```bash
+  # From the web interface
+  1. Edit page in browser
+  2. Click Commit changes
+  3. Add descriptive message like "Fix collaboration tab"
+  4. Create pull request for review
+  ```
+</CodeGroup>
+
+<Callout kind="info">
+  Branches let you draft major updates without affecting the live site. Merge via PRs.
+</Callout>
+
+These features work together to make your documentation scalable and team-friendly.
